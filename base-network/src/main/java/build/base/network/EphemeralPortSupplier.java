@@ -66,7 +66,7 @@ public class EphemeralPortSupplier
 
     /**
      * Creates a new {@link EphemeralPortSupplier} which leases ports across the entire ephemeral port range for
-     * this host and reserves sockets on the all of the host's reachable local addresses.
+     * this host and reserves sockets on all of the host's reachable local addresses.
      *
      * @return a new {@link EphemeralPortSupplier}
      */

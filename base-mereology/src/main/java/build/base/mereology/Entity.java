@@ -52,7 +52,7 @@ public interface Entity<T> {
      * <i>part</i>.
      * <p>
      * Should the {@link #object()} not be a <i>direct</i> <i>part</i> of a {@link Composite},
-     * an {@link Optional#empty()}} will be returned.
+     * an {@link Optional#empty()} will be returned.
      *
      * @return the {@link Optional} {@link Composite}
      */
@@ -63,7 +63,7 @@ public interface Entity<T> {
      * {@link Composite}.
      * <p>
      * Should the {@link #object()} not be a <i>direct</i> <i>part</i> of a {@link Composite},
-     * an {@link Optional#empty()}} will be returned.
+     * an {@link Optional#empty()} will be returned.
      *
      * @return the {@link Optional} <i>direct</i> <i>part</i>
      */
@@ -82,9 +82,9 @@ public interface Entity<T> {
 
     /**
      * Determines if the {@link Entity} {@link Object} is at the <i>boundary</i> of the {@link #hierarchy()}, meaning
-     * the {@link Object} is it not contained within an accessible {@link Composite} of a traversal.
+     * the {@link Object} is not contained within an accessible {@link Composite} of a traversal.
      *
-     * @return {@code true} if the {@link Object} at the <i>boundary</i>, {@code false} otherwise
+     * @return {@code true} if the {@link Object} is at the <i>boundary</i>, {@code false} otherwise
      */
     default boolean isBoundary() {
         return composite()

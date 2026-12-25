@@ -58,7 +58,7 @@ abstract class AbstractRepeated<T, C>
         super(matcher.previous);
 
         // exclude the pattern to be repeated from the sequence.
-        // it will be a nested with in the qualified pattern.
+        // it will be nested within the qualified pattern.
         matcher.previous = null;
         matcher.next = null;
 
@@ -114,7 +114,7 @@ abstract class AbstractRepeated<T, C>
     /**
      * Determines if the {@link AbstractRepeated} has any processing stages defined.
      *
-     * @return {@code true} when there are one ore more stages defined, {@code false} otherwise
+     * @return {@code true} when there are one or more stages defined, {@code false} otherwise
      */
     protected boolean hasStages() {
         return !this.stages.isEmpty();
